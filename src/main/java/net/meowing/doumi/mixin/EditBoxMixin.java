@@ -42,18 +42,18 @@ public abstract class EditBoxMixin {
 	@WrapMethod(method = "extractWidgetRenderState")
 	private void render(
 		//? if >=26.4-snapshot-5 {
-		/*GuiGraphicsExtractor graphics, Operation<Void> original
-		*///?} else {
-		GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a, Operation<Void> original
-		//?}
+		GuiGraphicsExtractor graphics, Operation<Void> original
+		//?} else {
+		/*GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a, Operation<Void> original
+		*///?}
 	) {
 		if (doumi$preeditInfo == null) {
 			original.call(
 				//? if >=26.4-snapshot-5 {
-				/*graphics
-				*///?} else {
-				graphics, mouseX, mouseY, a
-				//?}
+				graphics
+				//?} else {
+				/*graphics, mouseX, mouseY, a
+				*///?}
 			);
 			return;
 		}
@@ -67,10 +67,10 @@ public abstract class EditBoxMixin {
 		try {
 			original.call(
 				//? if >=26.4-snapshot-5 {
-				/*graphics
-				*///?} else {
-				graphics, mouseX, mouseY, a
-				 //?}
+				graphics
+				//?} else {
+				/*graphics, mouseX, mouseY, a
+				 *///?}
 			);
 		} finally {
 			value = prevValue;

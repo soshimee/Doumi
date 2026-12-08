@@ -1,5 +1,5 @@
 //?if <26.4-snapshot-4 {
-package net.meowing.doumi.mixin;
+/*package net.meowing.doumi.mixin;
 
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
@@ -66,4 +66,4 @@ public class AbstractSignEditScreenMixin {
 		}
 	}
 }
-//?}
+*///?}

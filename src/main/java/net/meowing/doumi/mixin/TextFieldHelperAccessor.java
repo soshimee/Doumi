@@ -1,5 +1,5 @@
 //?if <26.4-snapshot-4 {
-package net.meowing.doumi.mixin;
+/*package net.meowing.doumi.mixin;
 
 import net.minecraft.client.gui.font.TextFieldHelper;
 import org.spongepowered.asm.mixin.Mixin;
@@ -17,4 +17,4 @@ public interface TextFieldHelperAccessor {
 	@Accessor("selectionPos")
 	void doumi$setSelectionPos(int selectionPos);
 }
-//?}
+*///?}

@@ -45,10 +45,10 @@ public class IMEPreeditOverlayMixin {
 	)
 	private void renderCancelDraw(
 		//? if >=26.4-snapshot-5 {
-		/*GuiGraphicsExtractor graphics, CallbackInfo ci
-		*///?} else {
-		GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a, CallbackInfo ci
-		 //?}
+		GuiGraphicsExtractor graphics, CallbackInfo ci
+		//?} else {
+		/*GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a, CallbackInfo ci
+		 *///?}
 	) {
 		ci.cancel();
 	}
